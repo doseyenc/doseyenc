@@ -77,6 +77,27 @@
 
 ---
 
+<br>
+
+### Kopya: Clipboard Manager for macOS
+**Kopyaladığın her şeyi hatırlayan, menü çubuğunda yaşayan hafif ve hızlı pano yöneticisi.**
+<br>
+<i>Lightweight menu bar clipboard manager with instant search, pinning and a ⌘⇧V global shortcut.</i>
+
+<br>
+
+<a href="https://github.com/doseyenc/Kopya" target="_blank">
+  <img src="https://img.shields.io/badge/View_on-GitHub-black?style=for-the-badge&logo=github&logoColor=white" alt="View on GitHub"/>
+</a>
+&nbsp;
+<a href="https://github.com/doseyenc/Kopya/releases/latest" target="_blank">
+  <img src="https://img.shields.io/badge/Download-Latest_Release-0078D4?style=for-the-badge&logo=apple&logoColor=white" alt="Download Release"/>
+</a>
+
+<br><br>
+
+---
+
 ## 🌐 Socials:
 [![Website](https://img.shields.io/badge/doseyen.com-%2320232a.svg?logo=googlechrome&logoColor=white)](https://doseyen.com/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cagridoseyen/)
 
